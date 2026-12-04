@@ -22,7 +22,7 @@ todo list
 | `tests/` | pytest examples |
 | `.github/workflows/ci.yml` | Runs tests on every push/PR to `main` |
 
-See the Project docs (`docs/github_actions_steps.md`) for the full walkthrough.
+CI also runs through Docker. See `docs/docker_github_actions.md` for Docker/Actions setup and local commands, or `docs/github_actions_steps.md` for the original workflow walkthrough.
 
 ## Remote
 
