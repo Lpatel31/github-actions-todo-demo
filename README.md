@@ -1,8 +1,5 @@
-<<<<<<< HEAD
 # github-actions-todo-demo
 Initial repo for Github setting
-=======
->>>>>>> origin/main
 # GitHub Actions Todo Demo
 
 Small Python CLI and pytest suite used to teach continuous integration with GitHub Actions.
